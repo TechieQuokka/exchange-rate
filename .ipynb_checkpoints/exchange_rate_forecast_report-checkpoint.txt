@@ -1,0 +1,112 @@
+
+################################################################################
+#                                                                              #
+#         USD/KRW EXCHANGE RATE ANALYSIS - COMPREHENSIVE SUMMARY REPORT        #
+#                                                                              #
+################################################################################
+
+================================================================================
+[1] DATA OVERVIEW
+================================================================================
+Analysis Period:        2020-11-26 to 2025-11-25
+Total Data Points:      1,300
+Training Data Points:   992 (80.0%)
+Test Data Points:       248 (20.0%)
+Sequence Length:        60 days
+
+================================================================================
+[2] HISTORICAL EXCHANGE RATE STATISTICS (5-Year Period)
+================================================================================
+Highest Rate:           1486.13 KRW
+Lowest Rate:            1083.68 KRW
+Average Rate:           1296.68 KRW
+Median Rate:            1317.92 KRW
+Standard Deviation:     103.71 KRW
+Range:                  402.45 KRW
+Coefficient of Var:     8.00%
+
+================================================================================
+[3] DAILY VOLATILITY STATISTICS
+================================================================================
+Maximum Daily Increase: 2.07%
+Maximum Daily Decrease: -3.44%
+Average Daily Change:   0.0240%
+Std Dev of Daily Change:0.59%
+Recent 30-day Volatility:18.20 KRW
+
+================================================================================
+[4] LSTM MODEL PERFORMANCE METRICS
+================================================================================
+Model Architecture:     3-Layer LSTM (128-64-32 units)
+Total Parameters:       128,417
+Training Epochs:        50
+Batch Size:             32
+
+Root Mean Square Error: 16.02 KRW
+Mean Absolute Error:    13.06 KRW
+R-squared Score:        0.7873
+Average Error Rate:     1.01%
+Model Accuracy:         98.99%
+
+================================================================================
+[5] CURRENT MARKET STATUS
+================================================================================
+Current Date:           2025-11-24
+Current Exchange Rate:  1474.22 KRW
+vs. 5-Year Average:     +177.54 KRW (+13.69%)
+vs. 5-Year High:        -11.91 KRW (-0.80%)
+vs. 5-Year Low:         +390.54 KRW (+36.04%)
+
+================================================================================
+[6] 30-DAY FORECAST SUMMARY
+================================================================================
+Forecast Period:        2025-11-25 to 2025-12-24
+Predicted Rate (Day 30):1368.75 KRW
+Expected Change:        -105.47 KRW (-7.15%)
+Predicted Trend:        DOWNWARD
+
+95% Confidence Interval:
+  Upper Bound:          1400.14 KRW
+  Lower Bound:          1337.36 KRW
+  Interval Width:       62.78 KRW
+
+================================================================================
+[7] WEEK-BY-WEEK FORECAST BREAKDOWN
+================================================================================
+Day  7 (2025-12-01): 1434.42 KRW  (Change:  -39.80 KRW,  -2.70%)
+Day 14 (2025-12-08): 1407.29 KRW  (Change:  -66.93 KRW,  -4.54%)
+Day 21 (2025-12-15): 1387.08 KRW  (Change:  -87.14 KRW,  -5.91%)
+Day 30 (2025-12-24): 1368.75 KRW  (Change: -105.47 KRW,  -7.15%)
+
+================================================================================
+[8] RISK ASSESSMENT
+================================================================================
+Recent Volatility Level: MODERATE (18.20 KRW)
+Prediction Confidence:   MODERATE (R² = 0.7873)
+Maximum Potential Gain:  -74.08 KRW (-5.03%)
+Maximum Potential Loss:  -136.86 KRW (-9.28%)
+
+================================================================================
+[9] KEY INSIGHTS
+================================================================================
+- Strong downward trend expected (>5% decrease)
+- Model shows moderate predictive performance (R² 0.6-0.8)
+- Current rate is in the upper 25% of historical range
+
+================================================================================
+[10] DISCLAIMER
+================================================================================
+This forecast is generated using LSTM deep learning model based on historical
+data patterns. Actual exchange rates are influenced by numerous factors including:
+- Monetary policy decisions by central banks
+- International trade relations and geopolitical events
+- Economic indicators (GDP, inflation, employment, etc.)
+- Market sentiment and investor behavior
+- Global financial market conditions
+
+This analysis should NOT be used as the sole basis for financial decisions.
+Please consult qualified financial advisors before making any investment choices.
+
+################################################################################
+Report Generated: 2025-11-25 06:30:21
+################################################################################
